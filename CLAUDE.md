@@ -73,7 +73,7 @@ Tres vistas que comparten los mismos datos: **Cliente** (`#pedir`), **Repartidor
 - **Fotos de sabores:** de Pexels, licencia libre (IDs en el README). `img/hero.jpg` es la foto real de las tarrinas de Voglio.
 
 ## Pendientes
-1. **GitHub Pages:** ya funciona en https://bdutruels10.github.io/voglio/ (desde `main` / root, con `.nojekyll`).
+1. **GitHub Pages EN PAUSA (29 nov):** el usuario pidió detener la página porque el cliente no le escribió y teme que la copie. En `main`, `index.html` es un aviso "página en pausa". **El prototipo completo está en la rama `prototipo`**: todo cambio al prototipo se hace ahí. Para reactivar: copiar `index.html` de `prototipo` a `main`. Se recomendó al usuario poner el repositorio en privado.
 2. **Confirmar con Voglio:**
    - Precios de 1 L, vasitos, menta y mayorista.
    - Si hay vasitos de todos los sabores.
@@ -86,5 +86,5 @@ Tres vistas que comparten los mismos datos: **Cliente** (`#pedir`), **Repartidor
 
 ## Notas técnicas
 - **Entorno:** la red permite unsplash.com, images.unsplash.com e images.pexels.com.
-- **Artefacto:** para republicarlo se usa el archivo `index.html` de este repositorio.
+- **Artefacto:** para republicarlo se usa el `index.html` de la rama `prototipo` (el de `main` es el aviso de pausa).
 - **Repositorio:** el usuario autorizó (25 nov 2026) hacer commit y push a `main` de cada cambio sin preguntar. Después de cada push, GitHub Pages se publica solo en uno o dos minutos.
