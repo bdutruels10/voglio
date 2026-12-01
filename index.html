@@ -990,7 +990,7 @@ function optimize(stops,from=PLANTA,back=true){let t=nearest(stops,from),imp=tru
 function sequence(pend,from,opt){const u=pend.filter(o=>o.urgent),n=pend.filter(o=>!o.urgent);const a=opt?optimize(u,from,false):nearest(u,from),s=a.length?a[a.length-1]:from;let t=a.concat(opt?optimize(n,s):nearest(n,s));const f=t.find(o=>o.first);if(f)t=[f,...t.filter(o=>o!==f)];return t}
 let ROUTE=[],START=9*60,DONE_ORDER=[];
 /* Precios oficiales en Ecuador (USD por galón). Se actualizan cada semana. */
-const FUEL={actualizado:"2026-11-25",desde:"2026-11-12",hasta:"2026-12-11",tipos:{extra:["Extra / Ecopaís",3.125],super:["Súper",5.46],diesel:["Diésel",3.06]}};
+const FUEL={actualizado:"2026-12-01",desde:"2026-11-12",hasta:"2026-12-11",tipos:{extra:["Extra / Ecopaís",3.125],super:["Súper",5.46],diesel:["Diésel",3.06]}};
 let fuelType="extra";
 function fuelPick(){document.querySelectorAll(".fuelpick").forEach(g=>g.innerHTML=Object.entries(FUEL.tipos).map(([k,[n]])=>`<button type="button" data-fuel="${k}" aria-pressed="${k===fuelType}">${n}</button>`).join(""))}
 function setFuel(k){fuelType=k;const[n,pr]=FUEL.tipos[k];$("r-gal").value=pr.toFixed(2);$("r-fuel").textContent=`${DRIVER} usa ${n}: $${pr.toFixed(3)} el galón. Precio oficial vigente del ${fmtShort(FUEL.desde)} al ${fmtShort(FUEL.hasta)}, revisado el ${fmtShort(FUEL.actualizado)}.`;fuelPick();if(ptab==="vivo")routeSaving()}

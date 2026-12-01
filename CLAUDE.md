@@ -82,7 +82,7 @@ Tres vistas que comparten los mismos datos: **Cliente** (`#pedir`), **Repartidor
    - Costo por tarrina y capacidad de las máquinas.
 3. **Pedirles:** logo en archivo y fotos propias de cada sabor, para reemplazar las de Pexels.
 4. **Versión real (gratis):** Supabase (base de datos y cuentas) + GitHub Pages + dominio voglio.ec (comprobar si está libre en nic.ec; registrarlo a nombre de Voglio). WhatsApp con un toque, sin API. Pagos en efectivo o transferencia. Plan técnico: https://claude.ai/artifact/6n3i9Cz1JkeCSuMUVw43rd · Propuesta: https://claude.ai/artifact/LWNj57KMfRsrxP2ubFhWuW
-5. **Tarea semanal de gasolina:** todos los lunes 13:23 (hora de Ecuador) actualiza el objeto `FUEL` y lo sube a `main`. La primera corrida es el 30 nov; revisar que funcione.
+5. **Tarea semanal de gasolina:** todos los lunes 13:23 (hora de Ecuador) actualiza el objeto `FUEL` en `main`. La corrida del 30 nov revisó bien los precios (sin cambios) pero NO pudo subir: el repositorio no está agregado a la tarea programada (error 403). El usuario debe agregar bdutruels10/voglio a la tarea en claude.ai.
 
 ## Notas técnicas
 - **Entorno:** la red permite unsplash.com, images.unsplash.com e images.pexels.com.
